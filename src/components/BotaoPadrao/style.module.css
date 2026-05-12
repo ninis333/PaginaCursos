@@ -1,7 +1,7 @@
 .botao {
     background-color: var(--cor-primaria);
     color: var(--cor-texto-contraste);
-    padding: 0.625rem 1.25rem;
+    padding: 0.600rem 1.25rem;
     border: none;
     border-radius: 1rem;
     font-family: "Mona Sans", sans-serif;
@@ -9,6 +9,7 @@
     cursor: pointer;
     width: 150px;
     transition: filter 0.3s ease, transform 0.3s ease;;
+    margin-top: 1%;
 }
 
 .botao:hover {
