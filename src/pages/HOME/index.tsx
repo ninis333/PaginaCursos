@@ -64,7 +64,7 @@ export function Home(){
                 
                 <InputPadrao
                     type="text"
-                    placeholder="Nome do curso:"
+                    placeholder="Nome do curso:" 
                     value={nomeCurso}
                     onChange={(e) => setNomeCurso(e.target.value)}
                     list="cursos"
@@ -85,12 +85,12 @@ export function Home(){
             </datalist>
 
             <label className={styles.field}>
-                Período do cursos:
+                    
                 <select
                     className={styles.select}
                     value={periodoCurso}
                     onChange={(e) => setPeriodoCurso(e.target.value)}
-                >
+                ><option value="" disabled selected hidden>Escolha o período</option>
                     <option value="MATUTINO">MATUTINO</option>
                     <option value="VESPERTINO">VESPERTINO</option>
                     <option value="NOTURNO">NOTURNO</option>
@@ -119,7 +119,7 @@ export function Home(){
             <p>Editar</p>
             </div>
             <hr></hr>
-            
+
             {cursos.map((curso) => (
                 <div key={curso.id} className={styles.cabecarioEmbaixo}>
                     <p>{curso.nome}</p>
