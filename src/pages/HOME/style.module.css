@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Nixie+One&display=swap');
 
+@media (max-width: 600px) {
+    
+}
+
 h1{
     display: flex;
     justify-content: start;
@@ -42,10 +46,9 @@ h3{
 .field {
     display: flex;
     flex-direction: column;
-    background-origin: 21;
     width: 100%;
     font-family: "Mona Sans", sans-serif;
-    color: white;
+        color: rgba(255, 255, 255, 0.842);
 }
 
 .select {
@@ -59,7 +62,7 @@ h3{
     font-family: "Mona Sans", sans-serif;
     display: flex;
     align-self: center;
-    color: white;
+    color: rgba(255, 255, 255, 0.842);
 }
 
 .cabecario{
@@ -69,7 +72,8 @@ h3{
 }
 
 .cabecarioEmbaixo{
-    display: flex;
+    display: grid;
+    grid-template-columns: 330px 350px 60px;
     font-weight: 300;
 }
 
@@ -97,7 +101,7 @@ p{
 }
 
 hr{
-    width: 750px;
+    width: 800px;
     border: none;
     border-top: 1px solid #AEC8EA;
 }

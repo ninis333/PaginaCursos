@@ -90,7 +90,7 @@ export function Home(){
                     className={styles.select}
                     value={periodoCurso}
                     onChange={(e) => setPeriodoCurso(e.target.value)}
-                ><option value="" disabled selected hidden>Escolha o período</option>
+                ><option value="" disabled selected hidden>Escolha o período:</option>
                     <option value="MATUTINO">MATUTINO</option>
                     <option value="VESPERTINO">VESPERTINO</option>
                     <option value="NOTURNO">NOTURNO</option>
@@ -110,8 +110,24 @@ export function Home(){
                     placeholder="Buscar pelo curso"
                     value={BuscaCurso}
                     onChange={(e) => setBuscarCurso(e.target.value)}
+
+            list="cursos"
                 />
             </label>
+
+            <datalist id="cursos">
+                <option value="Informática" />
+                <option value="Administração" />
+                <option value="Contabilidade" />
+                <option value="Enfermagem" />
+                <option value="Direito" />
+                <option value="Engenharia Civil" />
+                <option value="Psicologia" />
+                <option value="Educação Física" />
+                <option value="Turismo" />
+                <option value="Marketing" />
+            </datalist>
+
 
             <div className={styles.cabecario}>
             <p>Curso</p>
